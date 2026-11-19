@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class NPC_movements3D: MonoBehaviour
 {
-       public Transform[] walkPoints;
+    public Transform[] walkPoints;
     public float speed = 2f;
 
     private int currentPoint = 0;
@@ -19,7 +19,7 @@ public class NPC_movements3D: MonoBehaviour
             speed * Time.deltaTime
         );
 
-        if (Vector3.Distance(transform.position, walkPoints[currentPoint].position) < 0.1f)
+            if (Vector3.Distance(transform.position, walkPoints[currentPoint].position) < 0.1f)
         {
             currentPoint++;
         }
