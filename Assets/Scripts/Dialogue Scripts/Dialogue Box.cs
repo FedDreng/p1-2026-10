@@ -20,6 +20,7 @@ public class DialogueBox : MonoBehaviour
    {
       if (other.CompareTag("Player"))
       {
+         print("player in");
          playerInRange = true;
          Debug.Log("Press E");
       }
