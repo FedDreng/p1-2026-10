@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public class CameraFollow : MonoBehaviour
+{
+
+    [SerializeField] private Transform target;
+    [SerializeField] private Vector3 offset = new Vector3 (0, 0, -10);
+    [SerializeField] private float smoothSpeed = 5f;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    private void LateUpdate()
+    {
+        if (target != null)
+        {
+            Vector3 targetPosition = target.position + offset;
+            transform.position = Vector3.Lerp(transform.position.normalized , targetPosition, smoothSpeed * Time.deltaTime);
+        }
+    }
+}
