@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -9,17 +10,22 @@ public class DialogueManager : MonoBehaviour
  private Queue<string> sentences;
  public TextMeshProUGUI textBox;
  public TextMeshProUGUI nameText;
+ private string[] speakers;
+ private int lineNumber;
 
  private void Start()
  {
      sentences = new Queue<string>();
+     dialoguePanel.SetActive(false);
  }
 
     public void StartDialogue(Dialogue dialogue)
     {
         dialoguePanel.SetActive(true);
         sentences.Clear();
-        nameText.text = dialogue.npcName;
+        speakers = dialogue.speakers;
+        lineNumber = 0;
+        nameText.text = dialogue.speakers[0];
         foreach (string sentence in dialogue.sentences)
         {
             sentences.Enqueue(sentence);
@@ -39,6 +45,9 @@ public class DialogueManager : MonoBehaviour
         StopAllCoroutines();
         textBox.text = "";
         string sentence = sentences.Dequeue();
+        if(lineNumber < speakers.Length)
+            nameText.text = speakers[lineNumber]; // Show who is talking
+        lineNumber++; // Moves on to the next speaker
         StartCoroutine(DisplayCharacter(sentence));
     }
     public void NextSentence()
@@ -53,6 +62,21 @@ public class DialogueManager : MonoBehaviour
         {
             textBox.text += character;
             yield return new WaitForSeconds (0.03f);
+        }
+    }
+
+    public void EndDialogue()
+    {
+        StopAllCoroutines();
+        sentences.Clear();
+        dialoguePanel.SetActive(false);
+    }
+
+    private void Update()
+    {
+        if (dialoguePanel.activeSelf && Input.GetKeyDown(KeyCode.F))
+        {
+            NextSentence();
         }
     }
 }
