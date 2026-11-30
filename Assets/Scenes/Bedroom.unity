@@ -373,7 +373,7 @@ GameObject:
   - component: {fileID: 870345234}
   - component: {fileID: 870345233}
   m_Layer: 0
-  m_Name: Untitled_Artwork_3
+  m_Name: Plakat 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -537,7 +537,7 @@ GameObject:
   - component: {fileID: 1082868295}
   - component: {fileID: 1082868294}
   m_Layer: 0
-  m_Name: Untitled_Artwork_4
+  m_Name: Plakat 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1024,7 +1024,7 @@ GameObject:
   - component: {fileID: 2104481656}
   - component: {fileID: 2104481655}
   m_Layer: 0
-  m_Name: Untitled_Artwork_2-2
+  m_Name: Plakat 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
