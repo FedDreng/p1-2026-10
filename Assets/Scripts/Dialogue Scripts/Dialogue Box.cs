@@ -4,6 +4,12 @@ public class DialogueBox : MonoBehaviour
 {
    public Dialogue dialogue;
    private bool playerInRange;
+   public GameObject ePrompt;  // Shows the "E" button when player is near NPC
+
+   private void Start()
+   {
+      ePrompt.SetActive(false);
+   }
 
    private void Update()
    {
@@ -14,6 +20,7 @@ public class DialogueBox : MonoBehaviour
    }
    public void StartDialogue()
    {
+      ePrompt.SetActive(false); // Hides the "E" button when conversation starts
       FindFirstObjectByType<DialogueManager>().StartDialogue(dialogue);
    }
    private void OnTriggerEnter(Collider other)
@@ -22,6 +29,7 @@ public class DialogueBox : MonoBehaviour
       {
          print("player in");
          playerInRange = true;
+         ePrompt.SetActive(true);
          Debug.Log("Press E");
       }
    }
@@ -31,6 +39,8 @@ public class DialogueBox : MonoBehaviour
       if (other.CompareTag("Player"))
       {
          playerInRange = false;
+         ePrompt.SetActive(false);
+         FindFirstObjectByType<DialogueManager>().EndDialogue();
       }
    }
 }
