@@ -1079,6 +1079,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3699503426970104897, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -248
+      objectReference: {fileID: 0}
     - target: {fileID: 9083366600561283511, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
       propertyPath: m_Name
       value: Dialogue Template
