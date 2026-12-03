@@ -1334,11 +1334,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -9.93
+      value: -9.74
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 62.06
+      value: 61.83
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1391,6 +1391,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2095666829}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2095666831}
   m_SourcePrefab: {fileID: 100100000, guid: d6d6c23d1f78e47bbb73aaced4b8d854, type: 3}
 --- !u!1 &1384577381
 GameObject:
@@ -2107,7 +2110,7 @@ Transform:
   m_GameObject: {fileID: 2002975176}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.99844223, z: -0, w: -0.055795312}
-  m_LocalPosition: {x: -22.86, y: -8.41, z: 53.71}
+  m_LocalPosition: {x: -17.75, y: -8.41, z: 53.71}
   m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -2319,6 +2322,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 15.220781, y: 1.960725, z: 10.050731}
   m_Center: {x: -0.1790625, y: 0.4803649, z: 0.27915832}
+--- !u!65 &2095666831
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095666827}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.50559616, y: 4.7552733, z: 9.510031}
+  m_Center: {x: 6.9757714, y: 1.8776371, z: 0.21551192}
 --- !u!1 &2104481654
 GameObject:
   m_ObjectHideFlags: 0
