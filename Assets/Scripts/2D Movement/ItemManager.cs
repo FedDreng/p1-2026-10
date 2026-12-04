@@ -40,7 +40,7 @@ public class ItemManager : MonoBehaviour
     {
         if (itemText != null)
         {
-            itemText.text = "Items: " + itemCount + " / 10";
+            itemText.text = "Light: " + itemCount + " / 4";
         }
     }
 }
