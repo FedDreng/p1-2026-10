@@ -2376,7 +2376,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   controller: {fileID: 750896427}
-  speed: 12
+  speed: 7
   gravity: -19.62
   jumpHeight: 3
   groundCheck: {fileID: 1516465677}
