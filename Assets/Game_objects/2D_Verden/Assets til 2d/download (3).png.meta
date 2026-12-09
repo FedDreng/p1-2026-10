@@ -98,6 +98,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -110,12 +123,38 @@ TextureImporter:
         width: 1448
         height: 1086
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
-      physicsShape: []
-      tessellationDetail: -1
+      physicsShape:
+      - - {x: 694, y: -223}
+        - {x: 697, y: -175}
+        - {x: 680, y: -3}
+        - {x: 620, y: 1}
+        - {x: 508, y: -11}
+        - {x: 502, y: -13}
+        - {x: 419, y: -12}
+        - {x: 387, y: 3}
+        - {x: 365, y: 2}
+        - {x: 363, y: 1}
+        - {x: 355, y: 9}
+        - {x: 322, y: -8}
+        - {x: 351, y: 4}
+        - {x: 286, y: 4}
+        - {x: 135, y: 25}
+        - {x: 79, y: 37}
+        - {x: 7, y: 43}
+        - {x: -57, y: 29}
+        - {x: -466, y: 44}
+        - {x: -512, y: 31}
+        - {x: -570, y: -291}
+        - {x: -591, y: -393}
+        - {x: -568, y: -430}
+        - {x: -295, y: -441}
+        - {x: -228, y: -442}
+        - {x: 669, y: -442}
+      tessellationDetail: 0.001
       bones: []
       spriteID: b65c41f16758892c0800000000000000
       internalID: -4424639891517422229
@@ -127,7 +166,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 889387840031e496f97034d5048f6bc4
     internalID: 0
     vertices: []
     indices: 
