@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 62916ab0b68862f40bbd651b52b352ba
+guid: 9c3f688606d8c70429c6f546de60f352
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -105,19 +105,19 @@ TextureImporter:
       name: olivebranch_animation_dark_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 4
-        width: 24
-        height: 29
+        x: 0
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f1c84ef7d66098240800000000000000
+      spriteID: e49462d1248373e4f968c78a498f80aa
       internalID: 4794370345679490079
       vertices: []
       indices: 
@@ -127,10 +127,10 @@ TextureImporter:
       name: olivebranch_animation_dark_1
       rect:
         serializedVersion: 2
-        x: 36
-        y: 5
-        width: 24
-        height: 29
+        x: 32
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -139,8 +139,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 705d5a31e6f609b4d8767c0cb3f960e1
-      internalID: 242770743
+      spriteID: 4490966c401123e4c9c3962e0983e6a0
+      internalID: -127116794
       vertices: []
       indices: 
       edges: []
@@ -149,10 +149,10 @@ TextureImporter:
       name: olivebranch_animation_dark_2
       rect:
         serializedVersion: 2
-        x: 68
-        y: 6
-        width: 24
-        height: 29
+        x: 64
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -161,8 +161,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2e75ec67e7e55094489b526f6a72106d
-      internalID: -685154474
+      spriteID: 39ffd6823e26b634384fb9626f497c49
+      internalID: -1090108190
       vertices: []
       indices: 
       edges: []
@@ -171,10 +171,10 @@ TextureImporter:
       name: olivebranch_animation_dark_3
       rect:
         serializedVersion: 2
-        x: 100
-        y: 7
-        width: 24
-        height: 29
+        x: 96
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -183,8 +183,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9dda230c86857b24c99d2a6816ab94c9
-      internalID: 259750896
+      spriteID: 69def80ca5f4e8746b45ca3b3e38bedd
+      internalID: 624194018
       vertices: []
       indices: 
       edges: []
@@ -193,10 +193,10 @@ TextureImporter:
       name: olivebranch_animation_dark_4
       rect:
         serializedVersion: 2
-        x: 132
-        y: 6
-        width: 24
-        height: 29
+        x: 128
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -205,8 +205,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7ce3be1a7259c7f4583bf19e1cf386ba
-      internalID: 1992040756
+      spriteID: 46d7f4b653100d740804641ba76a6ea5
+      internalID: -616461350
       vertices: []
       indices: 
       edges: []
@@ -215,10 +215,10 @@ TextureImporter:
       name: olivebranch_animation_dark_5
       rect:
         serializedVersion: 2
-        x: 164
-        y: 5
-        width: 24
-        height: 29
+        x: 160
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -227,8 +227,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 76dc8a302b90db040885240f9c1240d4
-      internalID: -840159560
+      spriteID: 8b212cb6ef6915840a57980449a22968
+      internalID: 147825176
       vertices: []
       indices: 
       edges: []
@@ -237,10 +237,10 @@ TextureImporter:
       name: olivebranch_animation_dark_6
       rect:
         serializedVersion: 2
-        x: 196
-        y: 4
-        width: 24
-        height: 29
+        x: 192
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -249,8 +249,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 43a1229b13c66244db518fd03cc4e092
-      internalID: -557646209
+      spriteID: 27661659f08aa074ea1514aae4530869
+      internalID: 344808885
       vertices: []
       indices: 
       edges: []
@@ -259,10 +259,10 @@ TextureImporter:
       name: olivebranch_animation_dark_7
       rect:
         serializedVersion: 2
-        x: 228
-        y: 3
-        width: 24
-        height: 29
+        x: 224
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -271,8 +271,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce27de8c390ee974d91557555e914b72
-      internalID: -1085559485
+      spriteID: fbf7c79acf83ccc45be9d10d87721001
+      internalID: -847981216
       vertices: []
       indices: 
       edges: []
@@ -281,10 +281,10 @@ TextureImporter:
       name: olivebranch_animation_dark_8
       rect:
         serializedVersion: 2
-        x: 260
-        y: 2
-        width: 24
-        height: 29
+        x: 256
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -293,8 +293,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 50fe3dce43f4da64b9dfafc6f0618a68
-      internalID: -2026305683
+      spriteID: b7d083f7dc6811d47b26f97bda84475f
+      internalID: -1853246981
       vertices: []
       indices: 
       edges: []
@@ -303,10 +303,10 @@ TextureImporter:
       name: olivebranch_animation_dark_9
       rect:
         serializedVersion: 2
-        x: 292
-        y: 1
-        width: 24
-        height: 29
+        x: 288
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -315,8 +315,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 35300e3b03df8744098458cd8b412a1d
-      internalID: -517833353
+      spriteID: 5454d8cf5d9721144aee6436af4e6534
+      internalID: 1890423093
       vertices: []
       indices: 
       edges: []
@@ -325,10 +325,10 @@ TextureImporter:
       name: olivebranch_animation_dark_10
       rect:
         serializedVersion: 2
-        x: 324
+        x: 320
         y: 0
-        width: 24
-        height: 29
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -337,8 +337,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0400ff3fd43dfaa439a52d172e4de029
-      internalID: -1002753392
+      spriteID: 03d936051ef04784b831cea7f5a9b9da
+      internalID: -2097101560
       vertices: []
       indices: 
       edges: []
@@ -347,10 +347,10 @@ TextureImporter:
       name: olivebranch_animation_dark_11
       rect:
         serializedVersion: 2
-        x: 356
-        y: 1
-        width: 24
-        height: 29
+        x: 352
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -359,8 +359,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d378afcb46740114b83818c9561d6744
-      internalID: -933158961
+      spriteID: 752e0d19ca8d02a45a14fe030d730cc3
+      internalID: -1548494062
       vertices: []
       indices: 
       edges: []
@@ -369,10 +369,10 @@ TextureImporter:
       name: olivebranch_animation_dark_12
       rect:
         serializedVersion: 2
-        x: 388
-        y: 2
-        width: 24
-        height: 29
+        x: 384
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -381,8 +381,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b40543077d1ff894e94c03205b293812
-      internalID: -1828495269
+      spriteID: 76510cf2f805a594691b2344d837823b
+      internalID: 798584364
       vertices: []
       indices: 
       edges: []
@@ -391,10 +391,10 @@ TextureImporter:
       name: olivebranch_animation_dark_13
       rect:
         serializedVersion: 2
-        x: 420
-        y: 3
-        width: 24
-        height: 29
+        x: 416
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -403,8 +403,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 009c79be71152884bafac97b501819db
-      internalID: -254822139
+      spriteID: 4411475e68bdce1499d10c455d868a47
+      internalID: -6130986
       vertices: []
       indices: 
       edges: []
@@ -413,10 +413,10 @@ TextureImporter:
       name: olivebranch_animation_dark_14
       rect:
         serializedVersion: 2
-        x: 452
-        y: 3
-        width: 24
-        height: 29
+        x: 448
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -425,8 +425,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: addc411e868105c4a9ec5d4a08b14cf1
-      internalID: -1438819064
+      spriteID: 0e1389ea5c2581046aca764fc5b9dde1
+      internalID: -2027854144
       vertices: []
       indices: 
       edges: []
@@ -435,10 +435,10 @@ TextureImporter:
       name: olivebranch_animation_dark_15
       rect:
         serializedVersion: 2
-        x: 484
-        y: 4
-        width: 24
-        height: 29
+        x: 480
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -447,8 +447,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0947cea8c0203e6488aec19843fbd45c
-      internalID: 226462688
+      spriteID: f35cad76237456648a17b69ad14cc9a9
+      internalID: 481164872
       vertices: []
       indices: 
       edges: []
@@ -457,10 +457,10 @@ TextureImporter:
       name: olivebranch_animation_dark_16
       rect:
         serializedVersion: 2
-        x: 516
-        y: 4
-        width: 24
-        height: 29
+        x: 512
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -469,8 +469,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a2fecc4439099ae49bd3ae4bea27c8a5
-      internalID: -1863283622
+      spriteID: fe520758689ac1245a5db7c761c39161
+      internalID: -1791252779
       vertices: []
       indices: 
       edges: []
@@ -479,10 +479,10 @@ TextureImporter:
       name: olivebranch_animation_dark_17
       rect:
         serializedVersion: 2
-        x: 548
-        y: 4
-        width: 24
-        height: 29
+        x: 544
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -491,8 +491,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2527df750ae408d499db0f44ef8cfb55
-      internalID: 785597601
+      spriteID: afb56ccd5a25a9c49a10cbb18f970442
+      internalID: 2091037538
       vertices: []
       indices: 
       edges: []
@@ -501,10 +501,10 @@ TextureImporter:
       name: olivebranch_animation_dark_18
       rect:
         serializedVersion: 2
-        x: 580
-        y: 4
-        width: 24
-        height: 29
+        x: 576
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -513,8 +513,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5e8adb5264fddca4680dc58ef91005f9
-      internalID: -554150906
+      spriteID: 6a62602f1ea1e3c44adfa2e730c2235e
+      internalID: -767578983
       vertices: []
       indices: 
       edges: []
@@ -523,10 +523,10 @@ TextureImporter:
       name: olivebranch_animation_dark_19
       rect:
         serializedVersion: 2
-        x: 612
-        y: 4
-        width: 24
-        height: 29
+        x: 608
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -535,8 +535,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6e4586c77b88fd419ce42bf1554392f
-      internalID: 451832666
+      spriteID: ca30c79a0fd87fd40bb1d1741cdf1ff9
+      internalID: -381245436
       vertices: []
       indices: 
       edges: []
@@ -545,10 +545,10 @@ TextureImporter:
       name: olivebranch_animation_dark_20
       rect:
         serializedVersion: 2
-        x: 644
-        y: 4
-        width: 24
-        height: 29
+        x: 640
+        y: 0
+        width: 32
+        height: 36
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -557,8 +557,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8be290a49cfb7c4488c3b686363bdf21
-      internalID: -1102499662
+      spriteID: 7c67a6b525f607c4fa4a4d073244fd93
+      internalID: -1240361029
       vertices: []
       indices: 
       edges: []
@@ -567,7 +567,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 4f904353dd324aa4baa65f86377e4b5b
+    spriteID: e6ff16ffd41dfc0449d711906d109877
     internalID: 0
     vertices: []
     indices: 
@@ -577,29 +577,29 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":36.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       olivebranch_animation_dark_0: 4794370345679490079
-      olivebranch_animation_dark_1: 242770743
-      olivebranch_animation_dark_10: -1002753392
-      olivebranch_animation_dark_11: -933158961
-      olivebranch_animation_dark_12: -1828495269
-      olivebranch_animation_dark_13: -254822139
-      olivebranch_animation_dark_14: -1438819064
-      olivebranch_animation_dark_15: 226462688
-      olivebranch_animation_dark_16: -1863283622
-      olivebranch_animation_dark_17: 785597601
-      olivebranch_animation_dark_18: -554150906
-      olivebranch_animation_dark_19: 451832666
-      olivebranch_animation_dark_2: -685154474
-      olivebranch_animation_dark_20: -1102499662
-      olivebranch_animation_dark_3: 259750896
-      olivebranch_animation_dark_4: 1992040756
-      olivebranch_animation_dark_5: -840159560
-      olivebranch_animation_dark_6: -557646209
-      olivebranch_animation_dark_7: -1085559485
-      olivebranch_animation_dark_8: -2026305683
-      olivebranch_animation_dark_9: -517833353
+      olivebranch_animation_dark_1: -127116794
+      olivebranch_animation_dark_10: -2097101560
+      olivebranch_animation_dark_11: -1548494062
+      olivebranch_animation_dark_12: 798584364
+      olivebranch_animation_dark_13: -6130986
+      olivebranch_animation_dark_14: -2027854144
+      olivebranch_animation_dark_15: 481164872
+      olivebranch_animation_dark_16: -1791252779
+      olivebranch_animation_dark_17: 2091037538
+      olivebranch_animation_dark_18: -767578983
+      olivebranch_animation_dark_19: -381245436
+      olivebranch_animation_dark_2: -1090108190
+      olivebranch_animation_dark_20: -1240361029
+      olivebranch_animation_dark_3: 624194018
+      olivebranch_animation_dark_4: -616461350
+      olivebranch_animation_dark_5: 147825176
+      olivebranch_animation_dark_6: 344808885
+      olivebranch_animation_dark_7: -847981216
+      olivebranch_animation_dark_8: -1853246981
+      olivebranch_animation_dark_9: 1890423093
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
