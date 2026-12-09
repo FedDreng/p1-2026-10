@@ -40,7 +40,7 @@ public class OlivePickup : MonoBehaviour
     {
         if (itemText != null)
         {
-            itemText.text = "Light: " + itemCount + " / 4";
+            itemText.text = "Light: " + itemCount + " / 1";
         }
     }
 }
