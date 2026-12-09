@@ -23,6 +23,7 @@ public class DialogueBox : MonoBehaviour
       ePrompt.SetActive(false); // Hides the "E" button when conversation starts
       FindFirstObjectByType<DialogueManager>().StartDialogue(dialogue);
    }
+   
    private void OnTriggerEnter(Collider other)
    {
       if (other.CompareTag("Player"))

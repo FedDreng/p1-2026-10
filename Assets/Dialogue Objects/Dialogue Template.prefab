@@ -300,6 +300,81 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1 &998562506533906652
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8950697371539878524}
+  - component: {fileID: 6929234459663126452}
+  - component: {fileID: 1739337924944958888}
+  m_Layer: 5
+  m_Name: VivianPortrait
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8950697371539878524
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 998562506533906652}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.3, y: 1.3, z: 1.3}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 2376298846751056920}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 264.04907, y: 421}
+  m_SizeDelta: {x: 373, y: 676}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &6929234459663126452
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 998562506533906652}
+  m_CullTransparentMesh: 1
+--- !u!114 &1739337924944958888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 998562506533906652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 5138196903551531915, guid: b1e6640abbbef4157a906cf7f2abf43a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &2186791674094741692
 GameObject:
   m_ObjectHideFlags: 0
@@ -397,6 +472,7 @@ MonoBehaviour:
     - I love Drawing
     - I dont have a life
     speakers: []
+    emotions: []
   ePrompt: {fileID: 190225386338024257}
 --- !u!1 &2436231372422184065
 GameObject:
@@ -582,6 +658,14 @@ MonoBehaviour:
   dialoguePanel: {fileID: 2186791674094741692}
   textBox: {fileID: 6087111592489219579}
   nameText: {fileID: 8131747806677992446}
+  characterPotraits:
+  - {fileID: 998562506533906652}
+  VivianSprites:
+  - {fileID: 5138196903551531915, guid: b1e6640abbbef4157a906cf7f2abf43a, type: 3}
+  - {fileID: -1550258347, guid: b1e6640abbbef4157a906cf7f2abf43a, type: 3}
+  - {fileID: 1390668653, guid: b1e6640abbbef4157a906cf7f2abf43a, type: 3}
+  - {fileID: -1613399588, guid: b1e6640abbbef4157a906cf7f2abf43a, type: 3}
+  MiloSprites: []
 --- !u!1 &4043218894051754185
 GameObject:
   m_ObjectHideFlags: 0
@@ -1159,6 +1243,7 @@ RectTransform:
   m_Children:
   - {fileID: 3168238500520212743}
   - {fileID: 3699503426970104897}
+  - {fileID: 8950697371539878524}
   - {fileID: 2904593430402219191}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
