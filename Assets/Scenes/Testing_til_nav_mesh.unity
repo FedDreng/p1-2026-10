@@ -874,6 +874,11 @@ MonoBehaviour:
     speakers:
     - person3
     - person4
+    emotions: []
+    eventOnEnd: 0
+    onEnd:
+      m_PersistentCalls:
+        m_Calls: []
   ePrompt: {fileID: 1346260321}
 --- !u!135 &468615622
 SphereCollider:
@@ -971,23 +976,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StoryEvent
   manager: {fileID: 1751883235}
   dialogue:
-    sentences: []
-    speakers: []
+    sentences:
+    - whats up
+    speakers:
+    - gha
+    emotions: []
+    eventOnEnd: 0
+    onEnd:
+      m_PersistentCalls:
+        m_Calls: []
   onFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1151976817}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
+      m_Calls: []
   automatic: 1
   ePrompt: {fileID: 0}
 --- !u!135 &476614323
@@ -1377,7 +1377,7 @@ MonoBehaviour:
   m_OverrideTileSize: 0
   m_TileSize: 256
   m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.16666667
+  m_VoxelSize: 0.033333335
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: 716dd666188f2e14ba61b6179a3843cf, type: 2}
   m_BuildHeightMesh: 0
@@ -1838,6 +1838,11 @@ MonoBehaviour:
     speakers:
     - person1
     - person1
+    emotions: []
+    eventOnEnd: 0
+    onEnd:
+      m_PersistentCalls:
+        m_Calls: []
   ePrompt: {fileID: 1346260321}
 --- !u!1001 &930646612
 PrefabInstance:
@@ -2282,6 +2287,11 @@ MonoBehaviour:
     - hh
     speakers:
     - nypersomn
+    emotions: []
+    eventOnEnd: 0
+    onEnd:
+      m_PersistentCalls:
+        m_Calls: []
   ePrompt: {fileID: 1346260321}
 --- !u!1 &1196830488
 GameObject:
