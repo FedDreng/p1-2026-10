@@ -5722,9 +5722,9 @@ MonoBehaviour:
   manager: {fileID: 1617710013}
   dialogue:
     sentences:
-    - whats up
+    - Hey, Milo, right? I've noticed you're always drawing in that sketchbook. How come you always keep to yourself?
     speakers:
-    - gha
+    - Vivien
     emotions: []
     eventOnEnd: 0
     onEnd:
@@ -5754,7 +5754,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1
+  m_Radius: 2.6
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &1146489274
 Rigidbody:
