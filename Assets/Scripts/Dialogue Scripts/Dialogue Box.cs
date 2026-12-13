@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class DialogueBox : MonoBehaviour
@@ -36,6 +37,27 @@ public class DialogueBox : MonoBehaviour
    }
 
    private void OnTriggerExit(Collider other)
+   {
+      if (other.CompareTag("Player"))
+      {
+         playerInRange = false;
+         ePrompt.SetActive(false);
+         FindFirstObjectByType<DialogueManager>().EndDialogue();
+      }
+   }
+
+   private void OnTriggerEnter2D(Collider2D other)
+   {
+      if (other.CompareTag("Player"))
+      {
+         print("player in");
+         playerInRange = true;
+         ePrompt.SetActive(true);
+         Debug.Log("Press E");
+      }
+   }
+
+   private void OnTriggerExit2D(Collider2D other)
    {
       if (other.CompareTag("Player"))
       {
