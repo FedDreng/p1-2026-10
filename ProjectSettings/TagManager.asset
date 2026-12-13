@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - player
+  - player2
   layers:
   - Default
   - TransparentFX
