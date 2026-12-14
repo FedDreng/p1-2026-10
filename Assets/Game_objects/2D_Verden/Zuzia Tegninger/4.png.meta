@@ -261,6 +261,10 @@ TextureImporter:
         - {x: -519, y: -628}
         - {x: -519, y: -607}
         - {x: -556, y: -607}
+      - - {x: -58, y: 32}
+        - {x: -245, y: -43}
+        - {x: -435, y: -50}
+        - {x: -310, y: -6}
       tessellationDetail: 0
       bones: []
       spriteID: af2de6115f89406c0800000000000000
