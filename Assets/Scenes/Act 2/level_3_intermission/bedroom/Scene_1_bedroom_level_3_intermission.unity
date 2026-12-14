@@ -3352,6 +3352,7 @@ GameObject:
   - component: {fileID: 1580538318}
   - component: {fileID: 1580538317}
   - component: {fileID: 1580538316}
+  - component: {fileID: 1580538319}
   m_Layer: 0
   m_Name: DeskTrigger
   m_TagString: Untagged
@@ -3394,14 +3395,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueBox
   dialogue:
     sentences:
-    - (My desk. Couple of sketch books lying around on the desk... Wait, isn't one missing?)
+    - (Why did I even bother showing up?)
+    - "(Of course they would do something like that, they don\u2019t even know me.)"
     speakers:
     - Milo
+    - Milo
     emotions: []
-    eventOnEnd: 0
+    eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 1580538319}
+          m_TargetAssemblyTypeName: nextSceneIDFKAct1Junk, Assembly-CSharp
+          m_MethodName: nextScene
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   ePrompt: {fileID: 519829750}
 --- !u!4 &1580538318
 Transform:
@@ -3418,282 +3433,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1622449495
-PrefabInstance:
+--- !u!114 &1580538319
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_Pivot.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_Pivot.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 916933113504447609, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: doEventOnEnd
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: dialogueSenders.Array.size
-      value: 16
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: dialogueMessages.Array.size
-      value: 16
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[0]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[1]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[2]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[3]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[4]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[5]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[6]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[7]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[8]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[9]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[0]'
-      value: Vivian, why didn't you come today?
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[1]'
-      value: "sry bout that i was feeling sick (\uFF61\xB7 \u2A4A \xB7\uFF61) ?"
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[2]'
-      value: No worries, just take your time to recover.
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[3]'
-      value: thx milooo~
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[4]'
-      value: hey on another note people are talking about the next get together.
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[5]'
-      value: it seems like it will happen tmrw afterclass sooo you coming??
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[6]'
-      value: "Of course, don't worry. I\u2019ll be there. And hey I was talking with some of your friends, Delilah seemed nice but Victoria was a jerk..."
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[7]'
-      value: ahahaha, sry bout that viccy must be jealous lol
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[8]'
-      value: What do you mean by that?
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[9]'
-      value: nothing dw about it xD
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[10]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[11]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[12]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[13]'
-      value: Milo
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[14]'
-      value: Vivian
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueSenders.Array.data[15]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[10]'
-      value: Sure, I just wanted to check up on you. I'll try and draw something new.
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[11]'
-      value: Hit me up if you have any of your "recommendations" haha.
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[12]'
-      value: sureee and hey thanks. i mean it!
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[13]'
-      value: See you around.
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[14]'
-      value: yea, cya :D
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: 'dialogueMessages.Array.data[15]'
-      value: '>Milo has left the chat.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1848304608}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: nextScene
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: nextSceneIDFKAct1Junk, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4303151321372070553, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: eventOnEnd.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 4949087293058612517, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7559250750119157262, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_Name
-      value: PhoneTemplate
-      objectReference: {fileID: 0}
-    - target: {fileID: 7559250750119157262, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 780384162221845295, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 1848304608}
-  m_SourcePrefab: {fileID: 100100000, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580538315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
+  sceneNum: 5
 --- !u!1001 &1650197971
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4017,109 +3769,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: -10.643}
---- !u!1 &1787476420
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1787476423}
-  - component: {fileID: 1787476422}
-  - component: {fileID: 1787476421}
-  m_Layer: 0
-  m_Name: BedTrigger
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!135 &1787476421
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1787476420}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 7.04
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1787476422
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1787476420}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd63181be9cebaa42a6a354d71b18521, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueBox
-  dialogue:
-    sentences:
-    - (Why did I even bother showing up?)
-    - "(Of course they would do something like that, they don\u2019t even know me.)"
-    speakers:
-    - Milo
-    - Milo
-    emotions: []
-    eventOnEnd: 1
-    onEnd:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1999279543}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: SetActive
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 1
-          m_CallState: 2
-        - m_Target: {fileID: 507464524}
-          m_TargetAssemblyTypeName: PlayerMovement, Assembly-CSharp
-          m_MethodName: set_enabled
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  ePrompt: {fileID: 519829750}
---- !u!4 &1787476423
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1787476420}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -32.54, y: -10.5, z: 61.47}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1836689837
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4320,24 +3969,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 28.785}
---- !u!1 &1848304604 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 780384162221845295, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-  m_PrefabInstance: {fileID: 1622449495}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1848304608
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1848304604}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
-  sceneNum: 2
 --- !u!1 &1849165913
 GameObject:
   m_ObjectHideFlags: 0
@@ -4418,7 +4049,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 17:12
+  m_text: 21:09
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
   m_sharedMaterial: {fileID: 2164040, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
@@ -4498,11 +4129,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1849165913}
   m_CullTransparentMesh: 1
---- !u!1 &1999279543 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7559250750119157262, guid: 085d2033d148d4f9d899c1cf32ba0821, type: 3}
-  m_PrefabInstance: {fileID: 1622449495}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2100044233
 GameObject:
   m_ObjectHideFlags: 0
@@ -4638,7 +4264,6 @@ SceneRoots:
   - {fileID: 1465229396}
   - {fileID: 1112573755}
   - {fileID: 1657040399}
-  - {fileID: 1622449495}
   - {fileID: 1382608666}
   - {fileID: 1836689837}
   - {fileID: 1650197971}
@@ -4649,7 +4274,6 @@ SceneRoots:
   - {fileID: 507464525}
   - {fileID: 1580538318}
   - {fileID: 725956104}
-  - {fileID: 1787476423}
   - {fileID: 1257500941}
   - {fileID: 962087252}
   - {fileID: 1847187467}

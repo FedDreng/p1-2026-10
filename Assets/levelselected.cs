@@ -10,6 +10,7 @@ public class levelselected : MonoBehaviour
 
     private void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
         oldBackground = background.sprite;
     }
 
