@@ -12,6 +12,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Act 1/OpeningScene.unity
     guid: 9847ac6aa5d4546ee93111adaf723f5c
   - enabled: 1
+    path: Assets/Scenes/Act 2/Level _1_intermission/Bedroom/Scene_1_Bedroom.unity
+    guid: 0a754ed17980445a1834dc12fa2a85a6
+  - enabled: 1
+    path: Assets/Scenes/Act 2/Level _1_intermission/Classroom/Scene_1_classroom.unity
+    guid: c0f8a19eafa13d245983abae9e6edd5a
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
