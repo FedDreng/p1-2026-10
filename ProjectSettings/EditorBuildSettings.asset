@@ -15,34 +15,70 @@ EditorBuildSettings:
     path: Assets/Scenes/Act 2/Level _1_intermission/Bedroom/Scene_1_Bedroom.unity
     guid: 0a754ed17980445a1834dc12fa2a85a6
   - enabled: 1
-    path: Assets/Scenes/Act 2/Level _1_intermission/Classroom/Scene_1_classroom.unity
-    guid: c0f8a19eafa13d245983abae9e6edd5a
-  - enabled: 1
     path: Assets/Scenes/Act 2/Level _1_intermission/Bedroom/Tutorial.unity
     guid: d647c977a8c254fda8cbfd1565a63118
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Act 2/Level _1_intermission/Classroom/Scene_1_classroom.unity
+    guid: c0f8a19eafa13d245983abae9e6edd5a
   - enabled: 1
-    path: Assets/Scenes/Level 1.unity
-    guid: 7da216838f4d5f1449794837064f107d
+    path: Assets/Scenes/Level Select.unity
+    guid: 21e32d57540283d47b37d675221a8214
   - enabled: 1
-    path: Assets/Scenes/Level 2.unity
-    guid: 1a9193e28fdad334d97cfe610dab2ec3
+    path: Assets/Scenes/Levels/Level 1.unity
+    guid: a21cee9e406226242a57d817407790ed
   - enabled: 1
-    path: Assets/Scenes/Level 3.unity
-    guid: 723fac4d41efc5645a9a86997906f36e
+    path: Assets/Scenes/Act 2/Level _1_intermission/Classroom/Scene_2_classroom.unity
+    guid: fd084e850946b174995ce63ea19e30d2
   - enabled: 1
-    path: Assets/Scenes/Level 4.unity
-    guid: 485b256a3c1e78145a391310e955f8a5
+    path: Assets/Scenes/Act 2/level_2/bedroom/Scene_1_bedroom_level_2.unity
+    guid: 7d2e906cd26854636aa46455229ac39f
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_2/Classroom/Scene_3_classroom.unity
+    guid: 40adce1e2722c3a4591f3f101c8b5f55
   - enabled: 1
     path: Assets/Scenes/Levels/Level 2.unity
     guid: a1917bb8186df478f9144ab7abcec8f6
   - enabled: 1
-    path: Assets/Scenes/Classroom_test/Classroom_v1.unity
-    guid: 3f3bcd5d8270846ca8786c95d504d0c9
+    path: Assets/Scenes/Act 2/level_3/bedroom/Scene_1_bedroom_level_3.unity
+    guid: a7be6cf2f9e444dffbf5e86404ce170e
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3/classroom/Scene_4.1_classroom.unity
+    guid: 4c0e3a5fbe25ccf4fa1c06b6c99ffa99
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3/bedroom/Scene_2_bedroom_level_3.unity
+    guid: 5ebbc150f52f64e74badf2d8b2871508
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3/classroom/Scene_5_classroom.unity
+    guid: 666ba523f82db114d960859a4ad71dfe
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3/party_scene/party_scene.unity
+    guid: 95e848de09ba14f45ab8ce7babdbf024
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3_intermission/bedroom/Scene_1_bedroom_level_3_intermission.unity
+    guid: bf7ae419a55e04483bf9a8af81a92fd6
   - enabled: 1
     path: Assets/Scenes/Levels/Level 3.unity
     guid: e23a2d3a1236f8c4a8d9682810f42d07
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3_intermission/bedroom/Scene_2_bedroom_level_3_intermission.unity
+    guid: 5ed37aa252a234104b084fdc2cca1625
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3_intermission/classroom/Scene_6_classroom.unity
+    guid: d0ecd79040cf7f14abd25dfbfd51f1b8
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_4/classroom/Scene_7_classroom1.unity
+    guid: 7c415cf1e7677c84b9b35384d4b572b5
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_4/bedroom/Scene_1_bedroom_level_4.unity
+    guid: 2977cf108763e4a47aa0a9ef16fd7f60
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 4.unity
+    guid: d7dbe9e074369426f8036214339e97c6
+  - enabled: 1
+    path: Assets/Scenes/Act 2/level_3_intermission/classroom/Scene_8_classroom1.unity
+    guid: 477a22a63152e20418ad44091824db33
+  - enabled: 1
+    path: Assets/Scenes/Levels/Level 2.5.unity
+    guid: 3c927f9b814d940caa3f011e5e59e09c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
