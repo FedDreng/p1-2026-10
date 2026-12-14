@@ -9223,10 +9223,7 @@ MonoBehaviour:
     - Vivian
     - Vivian
     - Milo
-    emotions:
-    - neutral
-    - neutral
-    - 
+    emotions: []
     eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
