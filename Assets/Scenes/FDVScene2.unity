@@ -276,7 +276,7 @@ GameObject:
   - component: {fileID: 628904788}
   - component: {fileID: 628904789}
   m_Layer: 0
-  m_Name: Vivian
+  m_Name: Player2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
