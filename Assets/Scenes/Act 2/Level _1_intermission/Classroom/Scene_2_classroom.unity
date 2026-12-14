@@ -2865,6 +2865,67 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -3321919801592875672, guid: c358eca9ef13944f9bf3d03d995c1bee, type: 3}
   m_PrefabInstance: {fileID: 1314259897}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &340674845
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.259296
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000031970376
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 23.851324
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_Name
+      value: VivianModelRigged_Cascadeur (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: efd1c712dbca446b390b0d646827d534, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: efd1c712dbca446b390b0d646827d534, type: 3}
 --- !u!1001 &349491894
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7835,7 +7896,7 @@ Transform:
   m_GameObject: {fileID: 897110816}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.769, y: 2.13, z: 1.42}
+  m_LocalPosition: {x: -0.769, y: 2.13, z: 0.44}
   m_LocalScale: {x: 0.05, y: 0.05, z: 0.05}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -10598,6 +10659,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 433650f5412174a7c95f143b56c55489, type: 3}
       propertyPath: m_Name
       value: P1Girl (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 433650f5412174a7c95f143b56c55489, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -14431,7 +14496,7 @@ Transform:
   m_GameObject: {fileID: 1503182308}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.731, y: 2.13, z: 1.17}
+  m_LocalPosition: {x: 0.731, y: 2.13, z: 0.78}
   m_LocalScale: {x: 0.05, y: 0.05, z: 0.05}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -22158,3 +22223,4 @@ SceneRoots:
   - {fileID: 391528998}
   - {fileID: 72926056}
   - {fileID: 691567845}
+  - {fileID: 340674845}
