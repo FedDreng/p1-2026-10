@@ -9197,14 +9197,14 @@ MonoBehaviour:
     - classmate 1
     - 'classmate 2 '
     - classmate 3
-    - Vivien
+    - Vivian
     - 
     - Milo
     emotions:
     - 
     - 
     - 
-    - 
+    - netural
     - 
     - 
     eventOnEnd: 1

@@ -9220,13 +9220,13 @@ MonoBehaviour:
     - I'm kidding, Milo.
     - Right. Class is starting, you should go to your seat.
     speakers:
-    - Vivien
-    - Vivien
+    - Vivian
+    - Vivian
     - Milo
     emotions:
     - neutral
     - neutral
-    - neutral
+    - 
     eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
