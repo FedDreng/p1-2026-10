@@ -6937,7 +6937,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &941006455
 Transform:
   m_ObjectHideFlags: 0
@@ -8763,7 +8763,7 @@ MonoBehaviour:
   dialogue:
     sentences:
     - Why are you here again??
-    - "I don\u2019t know, I was just here all of a sudden. "
+    - "I don\u2019t know, I was just here all of a sudden."
     - "Why did you try to \u201Cescape\u201D again, did something happen?"
     - You happened...
     - 'Your nagging and constant patronization is catching up to me. '
@@ -16750,7 +16750,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2071390464
 Transform:
   m_ObjectHideFlags: 0
