@@ -4549,7 +4549,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Deathzonesfixed
   respawnPoint: {fileID: 1701616997}
-  player2: {fileID: 0}
+  player2: {fileID: 2008505755}
   player2Offset: {x: 1.5, y: 0}
 --- !u!1 &502876065
 GameObject:
@@ -6250,7 +6250,7 @@ Transform:
   m_GameObject: {fileID: 804977164}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 35.10064, y: -84.16709, z: 0.01}
+  m_LocalPosition: {x: 41.95, y: -84.16709, z: 0.01}
   m_LocalScale: {x: 8.983053, y: 8.983053, z: 8.983053}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -8802,10 +8802,22 @@ MonoBehaviour:
     - shocked
     - 
     - 
-    eventOnEnd: 0
+    eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 1423584777}
+          m_TargetAssemblyTypeName: UnityEngine.CircleCollider2D, UnityEngine
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
   ePrompt: {fileID: 539978210}
 --- !u!1 &1261642161
 GameObject:
@@ -10507,8 +10519,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1423584776}
   - component: {fileID: 1423584779}
-  - component: {fileID: 1423584778}
   - component: {fileID: 1423584777}
+  - component: {fileID: 1423584780}
+  - component: {fileID: 1423584781}
   m_Layer: 0
   m_Name: Circle
   m_TagString: Untagged
@@ -10538,7 +10551,7 @@ CircleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1423584775}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -10567,21 +10580,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
---- !u!114 &1423584778
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1423584775}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 65fd491462e57f44f9a59a2fd0dd74a7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WinTrigger
-  SceneToLoad: Classroom
-  delayBeforeSceneChange: 2
-  fadeCanvasGroup: {fileID: 0}
 --- !u!212 &1423584779
 SpriteRenderer:
   serializedVersion: 3
@@ -10642,6 +10640,33 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1423584780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423584775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d2f1a5cc266f9045b80db46adb1346e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightPickup
+--- !u!114 &1423584781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423584775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd3810e496229674095e8349492b2d03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LampController
+  spriteRenderer: {fileID: 804977166}
+  lampSprites:
+  - {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
 --- !u!1 &1424255007
 GameObject:
   m_ObjectHideFlags: 0
@@ -10822,10 +10847,22 @@ MonoBehaviour:
     - 
     - surprised
     - 
-    eventOnEnd: 0
+    eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 2052059952}
+          m_TargetAssemblyTypeName: DialogueBox, Assembly-CSharp
+          m_MethodName: StartDialogue
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   ePrompt: {fileID: 539978210}
 --- !u!1 &1440931327
 GameObject:
@@ -10991,7 +11028,7 @@ Transform:
   m_GameObject: {fileID: 1463482930}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 132.6, y: -4.3, z: 0}
+  m_LocalPosition: {x: 133.4, y: 37.7, z: 0}
   m_LocalScale: {x: 2.4319, y: 2.4319, z: 2.4319}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14858,7 +14895,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Deathzonesfixed
   respawnPoint: {fileID: 1701616997}
-  player2: {fileID: 0}
+  player2: {fileID: 2008505755}
   player2Offset: {x: 1.5, y: 0}
 --- !u!61 &1822415497
 BoxCollider2D:
@@ -16710,14 +16747,13 @@ GameObject:
   m_Component:
   - component: {fileID: 2008505755}
   - component: {fileID: 2008505754}
-  - component: {fileID: 2008505753}
   - component: {fileID: 2008505752}
   - component: {fileID: 2008505751}
   - component: {fileID: 2008505750}
   - component: {fileID: 2008505749}
   - component: {fileID: 2008505748}
   m_Layer: 0
-  m_Name: Player2
+  m_Name: Player 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16854,27 +16890,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 8
---- !u!114 &2008505753
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2008505747}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd63181be9cebaa42a6a354d71b18521, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueBox
-  dialogue:
-    sentences: []
-    speakers: []
-    emotions: []
-    eventOnEnd: 0
-    onEnd:
-      m_PersistentCalls:
-        m_Calls: []
-  ePrompt: {fileID: 0}
 --- !u!50 &2008505754
 Rigidbody2D:
   serializedVersion: 5

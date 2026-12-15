@@ -153,7 +153,7 @@ public class DialogueManager : MonoBehaviour
         foreach (char character in sentence)
         {
             textBox.text += character;
-            yield return new WaitForSeconds (0.03f);
+            yield return new WaitForSeconds (0.01f);
         }
     }
 
