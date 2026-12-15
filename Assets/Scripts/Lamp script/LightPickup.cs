@@ -10,6 +10,7 @@ public class LightPickup : MonoBehaviour
             if (LampController.instance  != null)
             {
                 LampController.instance.AddLight();
+                lightAdjust.lightAdjustInstance.AddLight();
             }
 
             Destroy(gameObject);

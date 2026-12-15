@@ -3,6 +3,7 @@ using UnityEngine;
 public class lightScript : MonoBehaviour
 {
     [SerializeField] private GameObject Vivian;
+    [SerializeField] private Vector3 offset;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -13,6 +14,6 @@ public class lightScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = Vivian.transform.position;
+        transform.position = Vivian.transform.position + offset;
     }
 }
