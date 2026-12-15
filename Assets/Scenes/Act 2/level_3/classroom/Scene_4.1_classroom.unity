@@ -565,6 +565,7 @@ GameObject:
   m_Component:
   - component: {fileID: 40484883}
   - component: {fileID: 40484882}
+  - component: {fileID: 40484884}
   m_Layer: 0
   m_Name: dialog3
   m_TagString: Untagged
@@ -612,6 +613,18 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+        - m_Target: {fileID: 40484884}
+          m_TargetAssemblyTypeName: nextSceneIDFKAct1Junk, Assembly-CSharp
+          m_MethodName: nextScene
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   ePrompt: {fileID: 943965481}
 --- !u!4 &40484883
 Transform:
@@ -629,6 +642,19 @@ Transform:
   - {fileID: 943965482}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &40484884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40484881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
+  sceneNum: 13
 --- !u!1 &53791382 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 21645af19492046e4a7c059a310a1293, type: 3}
