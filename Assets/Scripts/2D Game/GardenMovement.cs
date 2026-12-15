@@ -9,6 +9,8 @@ public class GardenMovement : MonoBehaviour
     public float speed = 8f;
     public float jumpingPower = 16f;
     public bool isFacingRight = true;
+    
+    private Animator animator;
 
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck;
