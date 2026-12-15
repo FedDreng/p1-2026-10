@@ -11442,8 +11442,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GardenMovement
   horizontal: 0
-  speed: 18.2
-  jumpingPower: 26.9
+  speed: 10
+  jumpingPower: 18
   isFacingRight: 1
   rb: {fileID: 651281702}
   groundCheck: {fileID: 630535511}
