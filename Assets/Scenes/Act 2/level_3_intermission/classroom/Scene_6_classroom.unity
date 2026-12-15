@@ -5898,7 +5898,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
-  mouseSensitivity: 100
 --- !u!114 &696263212
 MonoBehaviour:
   m_ObjectHideFlags: 0
