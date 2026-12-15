@@ -4444,6 +4444,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WinTrigger
   SceneToLoad: Classroom
   delayBeforeSceneChange: 2
+  levelCompleteNum: 1
   fadeCanvasGroup: {fileID: 0}
 --- !u!212 &256222557
 SpriteRenderer:

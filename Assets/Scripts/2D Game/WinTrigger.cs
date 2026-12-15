@@ -8,6 +8,7 @@ public class WinTrigger : MonoBehaviour
     [Header("Scene Settings")]
     [SerializeField] public string SceneToLoad = "Classroom"; //which scene it changes to
     [SerializeField] public float delayBeforeSceneChange = 2f; //delay in seconds before scene change
+    [SerializeField] public int levelCompleteNum;
 
     [Header("UI Fade")]
     [SerializeField] public CanvasGroup fadeCanvasGroup; //drag a UI canvas in here for screen fade
@@ -19,6 +20,7 @@ public class WinTrigger : MonoBehaviour
         if (other.CompareTag("Player") && !isTriggered)
         {
             isTriggered = true;
+            flags.Complete(levelCompleteNum);
             StartCoroutine(WinRoutine());
         }
     }
@@ -65,12 +67,12 @@ public class WinTrigger : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 }
