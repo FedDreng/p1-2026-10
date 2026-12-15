@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Act 2/Level _1_intermission/Bedroom/Tutorial.unity
     guid: d647c977a8c254fda8cbfd1565a63118
   - enabled: 1
+    path: Assets/Scenes/Act 2/Level _1_intermission/Classroom/Scene_1_classroom.unity
+    guid: c0f8a19eafa13d245983abae9e6edd5a
+  - enabled: 1
     path: Assets/Scenes/Level Select.unity
     guid: 21e32d57540283d47b37d675221a8214
   - enabled: 1
