@@ -3,6 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class ExitButton : MonoBehaviour
 {
+    [SerializeField] private GameObject optionsCanvas;
+    
     public void Play()
     {
         SceneManager.LoadScene(1);
@@ -10,7 +12,7 @@ public class ExitButton : MonoBehaviour
 
     public void Options()
     {
-        print("such options");
+        optionsCanvas.SetActive(!optionsCanvas.activeSelf);
     }
     
     public void Exit()

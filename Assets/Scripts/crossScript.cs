@@ -8,8 +8,7 @@ public class crossScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        flags.Complete(1);
-        flags.Complete(2);
+        print(flags.IsComplete(levelDoorNum));
         checkFlags();
     }
 

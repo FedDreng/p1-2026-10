@@ -1,16 +1,24 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class volumeSliderScript : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private Slider slider;
+
     void Start()
     {
+        slider = GetComponent<Slider>();
         
+        slider.minValue = 0f;
+        slider.maxValue = 1f;
+        slider.value = PlayerPrefs.GetFloat("volume", 1f);   // load the saved value (default 1)
+        slider.onValueChanged.AddListener(SetVolume);
+        SetVolume(slider.value);
     }
 
-    // Update is called once per frame
-    void Update()
+    void SetVolume(float v)
     {
-        
+        AudioListener.volume = v;
+        PlayerPrefs.SetFloat("volume", v);                     // keeps it between sessions
     }
 }

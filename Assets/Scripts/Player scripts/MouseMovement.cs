@@ -1,11 +1,9 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class MouseMovement : MonoBehaviour
 {
-
-    public float mouseSensitivity = 100f;
+    
+    private float mouseSensitivity;
 
     float xRotation = 0;
     float yRotation = 0;
@@ -13,8 +11,11 @@ public class MouseMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        print(PlayerPrefs.GetFloat("mouseSensitivity"));
         //locking the player's curser to the middle of the screen + makes invisisble
         Cursor.lockState = CursorLockMode.Locked;
+        
+        mouseSensitivity = PlayerPrefs.GetFloat("mouseSensitivity") * 200;
     }
 
     // Update is called once per frame
