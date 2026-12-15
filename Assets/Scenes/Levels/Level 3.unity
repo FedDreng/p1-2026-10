@@ -11979,7 +11979,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GardenMovement
   horizontal: 0
-  speed: 10
+  speed: 8
   jumpingPower: 15
   isFacingRight: 1
   rb: {fileID: 1654769004}
@@ -13648,7 +13648,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1859299463}
   - component: {fileID: 1859299462}
-  - component: {fileID: 1859299461}
   - component: {fileID: 1859299460}
   - component: {fileID: 1859299459}
   - component: {fileID: 1859299458}
@@ -13769,27 +13768,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 8
---- !u!114 &1859299461
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1859299455}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd63181be9cebaa42a6a354d71b18521, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueBox
-  dialogue:
-    sentences: []
-    speakers: []
-    emotions: []
-    eventOnEnd: 0
-    onEnd:
-      m_PersistentCalls:
-        m_Calls: []
-  ePrompt: {fileID: 0}
 --- !u!50 &1859299462
 Rigidbody2D:
   serializedVersion: 5
