@@ -9132,12 +9132,12 @@ MonoBehaviour:
     - Vivian
     emotions:
     - surprised
-    - 
+    - suprised
     - angry
     - surprised
-    - 
-    - 
-    - angry
+    - neutral
+    - neutral
+    - suprised
     - angry
     eventOnEnd: 0
     onEnd:
@@ -19610,19 +19610,19 @@ MonoBehaviour:
     - Milo
     - Vivian
     emotions:
-    - 
+    - angry
     - suprised
     - surprised
-    - 
+    - neutral
     - angry
     - surprised
-    - 
+    - neutral
     - surprised
-    - 
+    - neutral
     - surprised
-    - 
+    - suprised
     - surprised
-    - angry
+    - suprised
     eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
@@ -30977,11 +30977,11 @@ MonoBehaviour:
     - Vivian
     - Milo
     emotions:
-    - 
-    - 
+    - suprised
+    - neutral
     - angry
-    - 
-    - 
+    - neutral
+    - neutral
     eventOnEnd: 0
     onEnd:
       m_PersistentCalls:
