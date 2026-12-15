@@ -19610,8 +19610,8 @@ MonoBehaviour:
     - Milo
     - Vivian
     emotions:
-    - surprised
     - 
+    - suprised
     - surprised
     - 
     - angry
@@ -30970,19 +30970,16 @@ MonoBehaviour:
     - But I was here to relax...
     - Please?
     - Alright...
-    - I'm worried how long this light will last us...
     speakers:
     - Milo
     - Vivian
     - Milo
     - Vivian
     - Milo
-    - Vivian
     emotions:
     - 
     - 
     - angry
-    - 
     - 
     - 
     eventOnEnd: 0
