@@ -80,5 +80,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Levels/Level 2.5.unity
     guid: 3c927f9b814d940caa3f011e5e59e09c
+  - enabled: 1
+    path: Assets/Scenes/Act 3 (TBD)/END.unity
+    guid: 8e5cacdaadbeb49178c3041b653e9e15
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
