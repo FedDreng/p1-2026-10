@@ -1179,7 +1179,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
-  mouseSensitivity: 100
 --- !u!1001 &519829749
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4400,7 +4399,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
-  sceneNum: 0
+  sceneNum: 9
 --- !u!1 &2100044233
 GameObject:
   m_ObjectHideFlags: 0
