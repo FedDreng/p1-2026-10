@@ -9379,7 +9379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
-  sceneNum: 13
+  sceneNum: 15
 --- !u!1 &1018038068
 GameObject:
   m_ObjectHideFlags: 0
