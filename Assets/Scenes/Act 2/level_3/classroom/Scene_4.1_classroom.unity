@@ -800,7 +800,7 @@ MonoBehaviour:
     - Hey Victoria. Any idea why Vivian isn't here?
     - No clue. How come you're asking of all people? Mind your own business.
     - Was just curious, thanks.
-    - It's weird Vivian didn't show up today either? Is she some sort of slacker?? How come no one even cares?
+    - (It's weird Vivian didn't show up today either? Is she some sort of slacker?? How come no one even cares?)
     speakers:
     - Milo
     - Victoria
@@ -1435,7 +1435,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
-  mouseSensitivity: 100
 --- !u!114 &135328954
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2524,8 +2523,8 @@ MonoBehaviour:
   dialogue:
     sentences:
     - Hey, Delilah right? Have you heard anything from Vivian? I didn't see her today.
-    - Delilah, yeah. And I haven't anything, no, why do you ask? Are you guys in the same group?
-    - Nono, I just noticed and thought it was weird.
+    - Yeah. And I haven't heard anything, no, why do you ask? Are you guys in the same group?
+    - No no, I just noticed and thought it was weird.
     - You think so? I guess you don't know her that well, she just sort of does this every so often.
     - What? Seriously?
     - Yeah, she's probably out with some of her other friends from the other courses. Apparently she knows a lot of people from human resources or something.
@@ -4369,8 +4368,8 @@ MonoBehaviour:
   dialogue:
     sentences:
     - Hey, Delilah right? Have you heard anything from Vivian? I didn't see her today.
-    - Delilah, yeah. And I haven't anything, no, why do you ask? Are you guys in the same group?
-    - Nono, I just noticed and thought it was weird.
+    - Yeah. And I haven't heard anything, no, why do you ask? Are you guys in the samse group?
+    - No no, I just noticed and thought it was weird.
     - You think so? I guess you don't know her that well, she just sort of does this every so often.
     - What? Seriously?
     - Yeah, she's probably out with some of her other friends from the other courses. Apparently she knows a lot of people from human resources or something.
@@ -7818,9 +7817,9 @@ MonoBehaviour:
   dialogue:
     sentences:
     - Hey Victoria. Any idea why Vivian isn't here?
-    - No clue. How come you're asking of all people? Mind your own business.
+    - No clue. How come you're asking me of all people? Mind your own business.
     - Was just curious, thanks.
-    - It's weird Vivian didn't show up today either? Is she some sort of slacker?? How come no one even cares?
+    - (It's weird Vivian didn't show up today either? Is she some sort of slacker?? How come no one even cares?)
     speakers:
     - Milo
     - Victoria
@@ -10074,7 +10073,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueBox
   dialogue:
     sentences:
-    - I wonder when Vivian is going to show up.
+    - (I wonder when Vivian is going to show up.)
     speakers:
     - Milo
     emotions: []

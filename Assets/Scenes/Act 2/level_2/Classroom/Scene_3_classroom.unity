@@ -6131,7 +6131,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
-  mouseSensitivity: 100
 --- !u!114 &737998474
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9518,12 +9517,12 @@ MonoBehaviour:
     - (whispering) Did something happen?
     - (whispering) Are you sick?
     - It's nothing. I just... I forgot my text books on the way out. That's all.
-    - 
+    - ......
     - Forgot her textbook?
     speakers:
-    - classmate 1
-    - 'classmate 2 '
-    - classmate 3
+    - Classmate 1
+    - 'Classmate 2 '
+    - Classmate 3
     - Vivian
     - 
     - Milo
