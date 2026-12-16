@@ -1917,7 +1917,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 65fd491462e57f44f9a59a2fd0dd74a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinTrigger
-  SceneToLoad: Scene_2_bedroom_level_3_intermission
+  SceneToLoad: Scene_8_classroom1
   delayBeforeSceneChange: 2
   levelCompleteNum: 4
   fadeCanvasGroup: {fileID: 0}

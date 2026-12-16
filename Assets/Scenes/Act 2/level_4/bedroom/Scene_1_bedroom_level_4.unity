@@ -690,7 +690,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
-  sceneNum: 2
+  sceneNum: 22
 --- !u!1001 &266201767
 PrefabInstance:
   m_ObjectHideFlags: 0
