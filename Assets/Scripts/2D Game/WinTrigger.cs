@@ -25,6 +25,14 @@ public class WinTrigger : MonoBehaviour
         }
     }
 
+    public void winFunc()
+    {
+        print("faggot");
+        isTriggered = true;
+        flags.Complete(levelCompleteNum);
+        StartCoroutine(WinRoutine());
+    }
+
     private IEnumerator WinRoutine()
     {
         Debug.Log("Win item collected. Loading scene change");
