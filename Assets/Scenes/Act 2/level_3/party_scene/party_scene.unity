@@ -5204,6 +5204,7 @@ GameObject:
   m_Component:
   - component: {fileID: 500502352}
   - component: {fileID: 500502351}
+  - component: {fileID: 500502353}
   m_Layer: 0
   m_Name: Dialogu_2
   m_TagString: Untagged
@@ -5243,13 +5244,13 @@ MonoBehaviour:
     - Milo
     - Vivian
     emotions: []
-    eventOnEnd: 0
+    eventOnEnd: 1
     onEnd:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 0}
-          m_TargetAssemblyTypeName: UnityEngine.Playables.PlayableDirector, UnityEngine
-          m_MethodName: Resume
+        - m_Target: {fileID: 500502353}
+          m_TargetAssemblyTypeName: nextSceneIDFKAct1Junk, Assembly-CSharp
+          m_MethodName: nextScene
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -5276,6 +5277,19 @@ Transform:
   - {fileID: 1866075415}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &500502353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 500502350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
+  sceneNum: 16
 --- !u!1001 &512941835
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19203,7 +19217,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
-  mouseSensitivity: 100
 --- !u!114 &1631232175
 MonoBehaviour:
   m_ObjectHideFlags: 0
