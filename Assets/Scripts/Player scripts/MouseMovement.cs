@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class MouseMovement : MonoBehaviour
@@ -7,6 +8,9 @@ public class MouseMovement : MonoBehaviour
 
     float xRotation = 0;
     float yRotation = 0;
+    
+    public bool onlyYRotation = false;
+    public bool onlyXRotation = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -33,7 +37,18 @@ public class MouseMovement : MonoBehaviour
         //control rotation around y axis (look left and right)
         yRotation += mouseX;
 
-        //applying both rotations
-        transform.localRotation = Quaternion.Euler(xRotation, yRotation, 0f);
+        //applying rotation;
+        if (onlyYRotation && !onlyXRotation)
+        {
+            transform.localRotation = Quaternion.Euler(0f, yRotation, 0f);
+        }
+        else if (!onlyYRotation && onlyXRotation)
+        {
+            transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
+        }
+        else
+        {
+            transform.localRotation = Quaternion.Euler(xRotation, yRotation, 0f);
+        }
     }
 }
