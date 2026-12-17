@@ -6,8 +6,8 @@ public class mouseSensSlider : MonoBehaviour
 {
     private void Start()
     {
-        GetComponent<Slider>().value = PlayerPrefs.GetFloat("mouseSensitivity");
         PlayerPrefs.SetFloat("mouseSensitivity", 0.6f);
+        GetComponent<Slider>().value = PlayerPrefs.GetFloat("mouseSensitivity");
     }
 
     public void changeMouseSensitivity()

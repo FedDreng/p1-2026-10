@@ -55,7 +55,7 @@ public class ChatManager : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.fKey.wasPressedThisFrame) DisplayMessage();
+        if (Keyboard.current.fKey.wasPressedThisFrame || Keyboard.current.enterKey.wasPressedThisFrame) DisplayMessage();
     }
 
     // Called by the player (button / F)
