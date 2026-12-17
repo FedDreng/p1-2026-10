@@ -162,6 +162,8 @@ PlayableDirector:
     value: {fileID: 6559302}
   - key: {fileID: -1165442199626281226, guid: 977e6e0fcbb80454c9dd61874e6faa19, type: 2}
     value: {fileID: 1163930082}
+  - key: {fileID: -1719812912801083610, guid: 977e6e0fcbb80454c9dd61874e6faa19, type: 2}
+    value: {fileID: 1905512245}
   m_ExposedReferences:
     m_References:
     - db59617528a9ffe4082bc93a6a638e14: {fileID: 270638115}
@@ -2367,7 +2369,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0.3437725, y: 0.00000850161, z: 0.0000126185}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5.722451, y: 2.2572532}
+  m_AnchoredPosition: {x: 5.7224517, y: 2.2572503}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &270638117
@@ -5189,6 +5191,10 @@ PlayableDirector:
     value: {fileID: 270638117}
   - key: {fileID: 7808664332063131039, guid: cf114411fc607094584e39e0f1fdfc8e, type: 2}
     value: {fileID: 294278616}
+  - key: {fileID: -1127112258540001447, guid: cf114411fc607094584e39e0f1fdfc8e, type: 2}
+    value: {fileID: 1905512245}
+  - key: {fileID: -8911796722186240172, guid: cf114411fc607094584e39e0f1fdfc8e, type: 2}
+    value: {fileID: 1905512246}
   m_ExposedReferences:
     m_References:
     - 5497707c4060c424b964aac20bc2c169: {fileID: 270638115}
@@ -16219,6 +16225,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 9bba49c4a15a94eb5871a250505304f7, type: 3}
       propertyPath: m_Name
       value: P1Girl2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9bba49c4a15a94eb5871a250505304f7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
