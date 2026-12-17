@@ -214,7 +214,6 @@ GameObject:
   - component: {fileID: 35804093}
   - component: {fileID: 35804096}
   - component: {fileID: 35804095}
-  - component: {fileID: 35804094}
   m_Layer: 5
   m_Name: MiloPortrait
   m_TagString: Untagged
@@ -241,28 +240,6 @@ RectTransform:
   m_AnchoredPosition: {x: 250.70001, y: 426.9939}
   m_SizeDelta: {x: 563, y: 958}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!95 &35804094
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 35804092}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: caf081aef1b7645eca6f0c838c2e69ad, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &35804095
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -283,7 +260,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2933844445562538828, guid: 562757a4d080d4208a1ece36fc2ecace, type: 3}
+  m_Sprite: {fileID: -8858607425143584443, guid: 9f18f3d62d8a6481eb553763b905d139, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

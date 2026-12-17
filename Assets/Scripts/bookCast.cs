@@ -1,11 +1,12 @@
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 
 public class bookCast : MonoBehaviour
 {
     public float maxDistance = 100f;
     public GameObject forwardUI;
-    [SerializeField] private int sceneChange;
+    [SerializeField] private UnityEvent transition;
 
     void Update()
     {
@@ -25,7 +26,7 @@ public class bookCast : MonoBehaviour
                 forwardUI.SetActive(true);
                 if (Input.GetKeyDown(KeyCode.F))
                 {
-                    SceneManager.LoadScene(sceneChange);
+                    transition.Invoke();
                 }
             }
             else
