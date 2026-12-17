@@ -6072,6 +6072,7 @@ GameObject:
   - component: {fileID: 737998470}
   - component: {fileID: 737998473}
   - component: {fileID: 737998474}
+  - component: {fileID: 737998475}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -6213,7 +6214,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::bookCast
   maxDistance: 100
   forwardUI: {fileID: 540363892}
-  sceneChange: 5
+  transition:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 737998475}
+        m_TargetAssemblyTypeName: nextSceneIDFKAct1Junk, Assembly-CSharp
+        m_MethodName: nextScene
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &737998474
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6226,6 +6241,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
+  onlyYRotation: 0
+  onlyXRotation: 0
+--- !u!114 &737998475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737998468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4944db44bd1804614ae418797789ce87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::nextSceneIDFKAct1Junk
+  sceneNum: 5
 --- !u!1001 &750417785
 PrefabInstance:
   m_ObjectHideFlags: 0

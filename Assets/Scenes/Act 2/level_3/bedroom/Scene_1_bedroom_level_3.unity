@@ -1464,6 +1464,10 @@ PrefabInstance:
       propertyPath: 'characterPotraits.Array.data[1]'
       value: 
       objectReference: {fileID: 35804092}
+    - target: {fileID: 8728345288601226523, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
+      propertyPath: m_text
+      value: Interact
+      objectReference: {fileID: 0}
     - target: {fileID: 9083366600561283511, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
       propertyPath: m_Name
       value: Dialogue Template

@@ -4668,6 +4668,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb32a4781353d5448349962d752596d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseMovement
+  onlyYRotation: 0
+  onlyXRotation: 0
 --- !u!114 &696263212
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10884,6 +10886,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1739337924944958888, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3979108815576315601, guid: e8faa06b239fd4c77a953cae61c8f1c1, type: 3}
     - target: {fileID: 2376298846751056920, guid: 3fd77d1328589374994ebbff99b50431, type: 3}
       propertyPath: m_Pivot.x
       value: 0
