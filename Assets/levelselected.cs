@@ -1,5 +1,7 @@
 using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class levelselected : MonoBehaviour
@@ -15,9 +17,15 @@ public class levelselected : MonoBehaviour
     }
 
     public void LoadLevel(int level)
-        {
-            UnityEngine.SceneManagement.SceneManager.LoadScene(level);
-        }
+    {
+        StartCoroutine(LoadLevelDelayed(level));
+    }
+
+    private IEnumerator LoadLevelDelayed(int level)
+    {
+        yield return  new WaitForSeconds(3);
+        SceneManager.LoadScene(level);
+    }
 
     public void showBackgroundImage()
     {
